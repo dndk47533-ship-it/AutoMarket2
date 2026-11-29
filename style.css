@@ -1,0 +1,544 @@
+html {
+  height: 100%;
+  background: 50% 50% no-repeat
+    url('data:image/svg+xml,<svg viewBox="-20 -5 60 40" width="140" xmlns="http://www.w3.org/2000/svg" opacity="0.2"><path d="M1 8l11-7 11 7v8l-11 7-11-7zm0 0l11 8 11-8m0 8L12 8 1 16M12 1v7m0 8v7" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"/><text x="-12" y="32" font-size="5" font-family="monospace" fill="currentColor">Built on CodePen</text></svg>');
+}
+
+body {
+  background-color: #111;
+  color: white;
+}
+
+.hero {
+  height: 500px;
+  display: flex;
+  align-items: center;
+  padding: 40px;
+  background-color: #1a1a1a;
+  justify-content: space-between;
+}
+
+.hero-content h2 {
+  font-size: 40px;
+  color: white;
+  width: 600px;
+}
+
+.hero-content a {
+  background-color: red;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+}
+
+.hero-img {
+  animation: carDriveIn 1.5s ease-out;
+  width: 650px;
+  height: auto;
+  object-fit: contain;
+}
+
+.cars {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(2, 350px);
+  justify-content: center;
+  gap: 30px 60px;
+  padding: 40px 20px;
+}
+
+img {
+  width: 300px;
+}
+
+.car-card {
+  animation: appear 1s ease;
+  transition: 0.3s;
+  background-color: #1c1c1c;
+  color: white;
+  border-radius: 15px;
+  padding: 20px;
+  width: 350px;
+  min-height: 450px;
+  border: 1px solid #333;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.car-card:hover{
+  transform: translateY(-5px) scale(1.03);
+}
+
+button {
+  background-color: #e60000;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: #ff3333;
+  transform: scale(1.05);
+}
+
+.bmw {
+  animation: report 1s ease;
+  position: relative;
+  background-color: #1c1c1c;
+  color: white;
+  border-radius: 15px;
+  padding: 20px;
+  width: 350px;
+  min-height: 450px;
+  border: 1px solid #333;
+  transition: 0.3s ease;
+}
+
+.bmw:hover {
+  transform: translateY(-5px) scale(1.03);
+}
+
+.mersedes {
+  animation: appear 1s ease;
+  position: relative;
+  background-color: #1c1c1c;
+  color: white;
+  border-radius: 15px;
+  padding: 20px;
+  width: 350px;
+  min-height: 450px;
+  border: 1px solid #333;
+  transition: 0.3s ease;
+}
+
+.mersedes:hover {
+  transform: translateY(-5px) scale(1.03);
+}
+
+.porshe {
+  animation: report 1s ease;
+  position: relative;
+  background-color: #1c1c1c;
+  color: white;
+  border-radius: 15px;
+  padding: 20px;
+  width: 350px;
+  min-height: 450px;
+  border: 1px solid #333;
+  transition: 0.3s ease;
+}
+
+.porshe:hover {
+  transform: translateY(-5px) scale(1.03);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #111;
+  border-bottom: 2px solid red;
+}
+
+nav {
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: red;
+}
+
+header a {
+  text-decoration: none;
+  font-size: 25px;
+}
+
+header h1 {
+  color: white;
+  font-size: 30px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+header h1 span {
+  color: red;
+}
+
+.cars span {
+  color: #ac0000;
+  font-family: cursive
+}
+
+.butt-audi {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background-color: #e60000;
+  padding: 1px;
+  border-radius: 5px;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+.butt-audi:hover {
+  background-color: darkred;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+.butt-bmw {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background-color: #e60000;
+  padding: 1px;
+  border-radius: 5px;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+.butt-bmw:hover {
+  background-color: darkred;
+}
+
+.butt-mercedes {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background-color: #e60000;
+  padding: 1px;
+  border-radius: 5px;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+.butt-mercedes:hover {
+  background-color: darkred;
+}
+
+.butt-porsche {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background-color: #e60000;
+  padding: 1px;
+  border-radius: 5px;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+.butt-porsche:hover {
+  background-color: darkred;
+}
+
+.audi-rs {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.audi-rs img {
+  width: 500px;
+  height: auto;
+  object-fit: cover;
+}
+
+.audi-text p {
+  font-size: 20px;
+}
+
+.audi-text img {
+  width: 100%;
+  height: auto;
+}
+
+.car-info {
+    position: relative;
+    width: 100%;
+    margin: 30px auto;
+}
+
+.car-info table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.car-info th,
+.car-info td {
+    border-bottom: 1px solid gray;
+    padding: 10px;
+}
+
+.car-info th {
+    text-align: left;
+}
+
+.car-info td {
+    text-align: right;
+}
+
+.car-photo {
+    position: absolute;
+    top: -70px;
+    right: 140px;
+    width: 400px;
+}
+
+.bmw-photo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.bmw-photo img {
+  width: 500px;
+  height: auto;
+  object-fit: cover;
+}
+
+.car-infor {
+  position: relative;
+  width: 100%;
+  margin: 30px auto;
+}
+
+.car-infor table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.car-infor th,
+.car-infor td {
+  border-bottom: 1px solid gray;
+  padding: 10px;
+}
+
+.car-infor th {
+  text-align: left;
+}
+
+.car-infor td {
+  text-align: right;
+}
+
+.bmw-spisok {
+  position: absolute;
+  top: -150px;
+  right: 180px;
+  width: 500px;
+  background: transparent;
+}
+
+.car-inform {
+  position: relative;
+  width: 100%;
+  margin: 30px auto;
+}
+
+.car-inform table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.car-infomr th,
+.car-inform td {
+  border-bottom: 1px solid gray;
+  padding: 10px;
+}
+
+.car-inform th {
+  text-align: left;
+}
+
+.car-inform td {
+  text-align: right;
+}
+
+.merc-photo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.merc-photo img {
+  width: 500px;
+  height: auto;
+  object-fit: cover;
+}
+
+.mercedes-photo {
+  position: absolute;
+  top: -80px;
+  right: 180px;
+  width: 400px;
+}
+
+.porsche-spisok {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.porsche-spisok img {
+  width: 500px;
+  height: auto;
+  object-fit: cover;
+}
+
+.car-informa {
+  position: relative;
+  width: 100%;
+  margin: 30px auto;
+}
+
+.car-informa table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.car-informa th,
+.car-informa td {
+  border-bottom: 1px solid gray;
+  padding: 10px;
+}
+
+.car-informa th {
+  text-align: left;
+}
+
+.car-informa td {
+  text-align: right;
+}
+
+.porsche-photo {
+  position: absolute;
+  top: -70px;
+  right: 200px;
+  width: 400px;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes report {
+    from {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@media (max-width: 768px) {
+  .cars {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .car-card {
+    width: 90%;
+  }
+}
+
+.footer {
+  background-color: #080808;
+  border-top: 2px solid red;
+  text-align: center;
+  padding: 40px 20px;
+  margin-top: 60px;
+}
+
+.footer h2 {
+  color: white;
+  font-size: 28px;
+}
+
+.footer h2 span {
+  color: red;
+}
+
+.footer p {
+  color: #aaa;
+}
+
+.footer-info {
+  margin-top: 25px;
+  border-top: 1px solid #333;
+  padding-top: 15px;
+}
+
+@keyframes carDriveIn {
+  from {
+    transform: translateX(600px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.audi-link {
+  color: white;
+  transition: color 0.3s ease;
+}
+
+.audi-link:hover {
+  color: red;
+}
+
+.bmw-link {
+  color: white;
+  transition: color 0.3s ease;
+}
+
+.bmw-link:hover {
+  color: red;
+}
+
+.merc-link {
+  color: white;
+  transition: color 0.3s ease;
+}
+
+.merc-link:hover {
+  color: red;
+}
+
+.porsche-link {
+  color: white;
+  transition: color 0.3s ease;
+}
+
+.porsche-link:hover {
+  color: red;
+}
